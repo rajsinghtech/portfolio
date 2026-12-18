@@ -1,14 +1,23 @@
 ---
-title: Links
+title: Projects
+slug: links
 links:
-  - title: Typeo
-    description: Typing website with neat quirks
-    website: https://teslarank.rajsingh.info
-    image: keyboard.svg
-  - title: TeslaRank
-    description: Tracking Tesla Telemetry Globaly
-    website: https://teslarank.rajsingh.info
-    image: ev.svg
+  - title: garage-operator
+    description: Kubernetes operator for the Garage S3-compatible object store, written in Go with Kubebuilder
+    website: https://github.com/rajsinghtech/garage-operator
+    image: typing.svg
+  - title: tsdnsproxy
+    description: Tailscale DNS proxy for 4via6 conversions and domain rewrites
+    website: https://github.com/rajsinghtech/tsdnsproxy
+    image: typing.svg
+  - title: tsflow
+    description: Network flow visualizer for Tailscale
+    website: https://github.com/rajsinghtech/tsflow
+    image: typing.svg
+  - title: Tailscale upstream contributions
+    description: Merged pull requests to tailscale/tailscale
+    website: https://github.com/tailscale/tailscale/pulls?q=is%3Apr+author%3Arajsinghtech+is%3Amerged
+    image: typing.svg
 menu:
     main: 
         weight: 4

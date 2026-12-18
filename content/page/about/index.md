@@ -7,9 +7,10 @@ menu:
             icon: about
 comments: false
 ---
-Hi there! My name is Raj Singh, and I’m a relentless tinkerer at heart. I thrive on diving deep into complex systems, breaking them apart (sometimes literally!) to uncover ways to make them better. My passion lies at the beautiful crossroads of Linux systems, Kubernetes, networking, and microservice architecture.
+I'm Raj Singh, a network and Kubernetes infrastructure engineer based in Austin, TX. I'm currently a Network Engineer at SpaceXAI.
 
-I’m driven by curiosity and an obsession with learning. Whether it’s debugging a stubborn Kubernetes cluster issue, writing code, or exploring IP allocation strategies, I love the challenge of turning chaos into clarity.
+My work is at the intersection of Linux systems, Kubernetes, and networking: Cilium, BGP, Gateway API, Flux GitOps, and Terraform.
 
-A glimpse of who I am and what I do can be seen in my personal projects. For instance, I’ve built an entire stack to process my Tesla’s telemetry data—streaming encrypted protobufs over mTLS, producing them to Kafka, deserializing and storing them in S3, and visualizing it all in Grafana. The entire stack runs seamlessly on Kubernetes and is accessible across both the internet and my local network. For me, projects like these aren’t just about the tech—they’re about pushing the boundaries of what’s possible.
-![](tesla.png)
+I build and maintain open source, including [garage-operator](https://github.com/rajsinghtech/garage-operator), a Kubernetes operator written in Go with Kubebuilder for the Garage S3-compatible object store, and [tsdnsproxy](https://github.com/rajsinghtech/tsdnsproxy), a DNS proxy for Tailscale. I've also contributed upstream to [tailscale/tailscale](https://github.com/tailscale/tailscale/pulls?q=is%3Apr+author%3Arajsinghtech+is%3Amerged) and other Kubernetes and networking projects.
+
+On this site I write about multi-cluster Kubernetes, Cilium and BGP, Gateway API, Tailscale, and GitOps. A good place to start is [Self-Hosting a Keiretsu](/p/self-hosting-a-keiretsu/).
