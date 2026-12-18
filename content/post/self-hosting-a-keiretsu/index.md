@@ -30,7 +30,7 @@ We call it a [keiretsu](https://en.wikipedia.org/wiki/Keiretsu) because that is 
 
 Ours is three houses. Kartik, Luke, and me. Homes, with the same services replicated so a bad day at one of them is not the whole group.
 
-The wiring lives in [the manifests](https://github.com/keiretsu-labs/kubernetes-manifests).
+The wiring lives in the manifests.
 
 ## Placement is a folder
 
@@ -101,4 +101,4 @@ Postgres is a file in git. WAL goes to Garage. A volume backup is real when it h
 
 I rent coding agents when I need them. This stack is what lets those agents move our infrastructure instead of chatting about it.
 
-The [manifests](https://github.com/keiretsu-labs/kubernetes-manifests) are the wiring.
+The manifests are the wiring.

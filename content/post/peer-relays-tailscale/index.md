@@ -179,8 +179,8 @@ You can verify peer relay connections using `tailscale ping`. Here's what the up
 ```
 $ tailscale ping robbinsdale-subnetrouter-0
 pong from robbinsdale-subnetrouter-0 (100.84.40.24) via DERP(ord) in 452ms
-pong from robbinsdale-subnetrouter-0 (100.84.40.24) via peer-relay(67.4.225.236:7777:vni:619) in 306ms
-pong from robbinsdale-subnetrouter-0 (100.84.40.24) via peer-relay(67.4.225.236:7777:vni:619) in 298ms
+pong from robbinsdale-subnetrouter-0 (100.84.40.24) via peer-relay(203.0.113.10:41641:vni:619) in 306ms
+pong from robbinsdale-subnetrouter-0 (100.84.40.24) via peer-relay(203.0.113.10:41641:vni:619) in 298ms
 ```
 
 The first ping routes through DERP (Chicago) at 452ms. By the second ping, Tailscale has established the peer relay path—latency drops to 298-306ms and stays consistent. The `vni:619` is a Virtual Network Identifier that isolates this relay session.

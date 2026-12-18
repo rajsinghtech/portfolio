@@ -16,17 +16,9 @@ url = "https://github.com/rajsinghtech"
 icon = "brand-github"
 
 [[social]]
-identifier = "twitter"
-name = "Twitter"
-url = "https://twitter.com/rajsinghtech"
-
-[social.params]
-icon = "brand-twitter"
-
-[[social]]
 identifier = "linkedin"
 name = "linkedin"
-url = "https://www.linkedin.com/in/rajsingh360/"
+url = "https://www.linkedin.com/in/rajsinghtech/"
 
 [social.params]
 icon = "brand-linkedin"

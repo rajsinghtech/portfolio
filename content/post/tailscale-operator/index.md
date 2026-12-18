@@ -18,8 +18,6 @@ draft: false
 
 The **Tailscale Kubernetes Operator** enables seamless integration between Kubernetes clusters and Tailscale's secure networking capabilities. In this deep dive, I'll explore how to use the operator to manage Tailscale connectivity in a Kubernetes environment.
 
-Live Kubernetes manifests for this setup can be found in my [GitHub repository](https://github.com/rajsinghtech/kubernetes-manifests/tree/main/clusters/talos-robbinsdale/apps/tailscale).
-
 ## How Tailscale Works
 
 Before diving into the operator specifics, it's helpful to understand how Tailscale works. Tailscale creates a secure mesh network using WireGuard for encrypted tunnels between nodes. Instead of traditional hub-and-spoke VPN architecture, Tailscale enables direct peer-to-peer connections between nodes where possible, falling back to DERP (Designated Encrypted Relay for Packets) servers when direct connections aren't possible.
@@ -120,7 +118,7 @@ apiVersion: v1
 kind: Service
 metadata:
   annotations:
-    tailscale.com/tailnet-fqdn: robbinsdale.taila31de.ts.net
+    tailscale.com/tailnet-fqdn: robbinsdale.example.ts.net
   name: tailscale-robbinsdale
   namespace: home
 spec:
@@ -224,7 +222,7 @@ The Connector pod operates in EasyNAT mode, enabling direct UDP connections when
 
 ```bash
 rajs@macbook % tailscale ping robbinsdale-connector
-pong from robbinsdale-connector (100.107.45.57) via 67.4.239.75:56786 in 33ms
+pong from robbinsdale-connector (100.107.45.57) via 203.0.113.10:41641 in 33ms
 ```
 
 This direct connectivity indicates successful NAT traversal without requiring DERP relay servers.
