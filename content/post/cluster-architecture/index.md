@@ -24,11 +24,8 @@ Some of the services I run in my cluster include:
 - Tesla Telemetry Injestion (streaming data from my Tesla Model Y)
 - Home Assistant (automation and monitoring of my home)
 - Media Server (Plex, Sonarr, Radarr, etc.)
-- [Typeo](https://typeo.io) (Typing practice)
+- Typeo (Typing practice)
 - [Immich](https://immich.app) (Photo backup and sharing)
-
-## Helpful Links
-- [Kubernetes Manifests](https://github.com/rajsinghtech/kubernetes-manifests) - My personal GitOps repository of kubernetes manifests.
 
 ## Components
 - **RKE2** - Lightweight, production-grade Kubernetes distribution, without unnecessary overhead.
