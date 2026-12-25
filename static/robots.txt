@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rajsingh.info/sitemap.xml
