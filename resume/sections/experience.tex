@@ -2,52 +2,48 @@
 \usepackage{TLCresume}
 \begin{document}
 
-\subsection{Customer Success Engineer \hfill Mar 2025 --- Present}
-\subtext{Tailscale \hfill California, United States (Hybrid)}
+\subsection{Network Engineer \hfill Sep 2026 --- Present}
+\subtext{SpaceXAI \hfill Austin, TX}
 \begin{zitemize}
-\item{Own enterprise technical health for AI-native accounts on Tailscale across GPU training clusters and Kubernetes platforms --- Anthropic, xAI, OpenAI, CoreWeave, Mistral, Figure AI. Embed on sidecar/operator networking, DNS, node quotas, and routing.}
-\item{Lead production troubleshooting on critical Linux networking failures --- DNS, BGP, DERP, peer-relay reachability, proxy and firewall --- across hybrid cloud and bare-metal GPU environments. Internal SME on peer relays, NAT traversal, and containerized Tailscale.}
-\item{Translate customer needs into engineering: file issues, shepherd PRs, contribute public docs, and influence the roadmap (traffic steering, scoped destinations, connector architecture). Ship customer-facing open source --- tsflow (flow visualizer) and tsdnsreflector (CoreDNS pattern, deployed at Anthropic).}
+\item{Operate and scale data center networking, BGP routing, and WAN and backbone interconnects across multiple sites, supporting new site turn-ups and capacity growth.}
+\item{Build network automation and infrastructure as code with Go, Python, Terraform, Ansible, NetBox, and GitOps to automate provisioning, configuration, and drift checks, and improve monitoring, visibility, and alerting with Prometheus and Grafana telemetry.}
+\item{Debug and resolve high-severity network issues across Kubernetes and Linux host networking (eBPF, Cilium, DNS), and harden routing, security, and failover reliability for firewalls, VPN and overlay networks, and zero-trust access.}
+\end{zitemize}
+
+\subsection{Tailscale \hfill California, United States (Hybrid)}
+{\bfseries Team Lead -- Customer Success \hfill Jul 2026 --- Sep 2026}\par
+{\bfseries Customer Success Engineer \hfill Mar 2025 --- Jul 2026}
+\begin{zitemize}
+\item{Owned enterprise technical health for AI-native accounts running Tailscale across GPU training clusters and Kubernetes platforms, including Anthropic, xAI, OpenAI, CoreWeave, Mistral, and Figure AI; focused on sidecar/operator networking, DNS, node quotas, and routing.}
+\item{Led production troubleshooting of critical Linux networking failures (DNS, BGP, DERP, peer-relay reachability, proxy, and firewall) across hybrid cloud and bare-metal GPU environments.}
+\item{Turned customer needs into engineering work: filed issues, shepherded pull requests, contributed public documentation, and influenced the roadmap (traffic steering, scoped destinations, connector architecture).}
+\item{Contributed 19 merged pull requests to tailscale/tailscale and 4 to tailscale/tailscale-client-go-v2 (2025--2026), spanning the Kubernetes operator, DERP relay servers, peer relays, container boot, and VIP services.}
+\item{Shipped customer-facing open source: tsflow, a Tailscale network flow visualizer (216 GitHub stars), and tsdnsreflector, a CoreDNS pattern.}
 \end{zitemize}
 
 \subsection{Customer Reliability Engineer \hfill Jun 2024 --- Mar 2025}
 \subtext{Isovalent/Cisco \hfill Milpitas, CA}
 \begin{zitemize}
-\item{Owned Cilium Enterprise production reliability for OpenAI, Palantir, Databricks, and Capital One --- reducing operational risk and improving performance on bare-metal and GPU-adjacent Kubernetes clusters.}
+\item{Owned Cilium Enterprise production reliability for OpenAI, Palantir, Snowflake, Databricks, and Capital One, reducing operational risk and improving performance on bare-metal and GPU-adjacent Kubernetes clusters.}
 \item{Partnered with Solutions Architects and Engineering to resolve incidents, sharpen documentation, and optimize Kubernetes and networking practices across large-scale environments.}
 \item{Ran production readiness reviews and built automated customer-reproduction environments; cut MTTR by authoring knowledge base articles and automating monitoring.}
 \end{zitemize}
-
 
 \subsection{Platform Engineer \hfill Jun 2023 --- Jun 2024}
 \subtext{Hyatt Corporation \hfill Chicago, IL}
 \begin{zitemize}
 \item{Drove microservice architecture strategy across platform teams, partnering with product engineering on scalable design.}
-\item{Engineered networking tooling that reduced customer latency and developer friction --- persistent storage, L3-L7 load balancers, kube-proxy, DNS --- and streamlined incoming CDN traffic with faster F5 pool changes and automated change requests.}
+\item{Engineered networking tooling that reduced customer latency and developer friction across persistent storage, L3--L7 load balancers, kube-proxy, and DNS; led an initiative to run persistent workloads on Kubernetes with Longhorn storage, retiring 30+ virtual machines that ran Redis, RabbitMQ, and Kafka.}
+\item{Streamlined incoming CDN traffic with faster F5 pool changes and automated change requests.}
 \item{Stood up Datadog monitoring across platform teams to enforce SLO compliance and enable proactive incident response.}
 \end{zitemize}
 
-
-%====================
-% EXPERIENCE A
-%====================
 \subsection{DevOps Engineer \hfill May 2021 --- Jun 2023}
-\subtext{Casey's General Stores, Inc \hfill Ankeny, IA}
+\subtext{Casey's General Stores, Inc. \hfill Ankeny, IA}
 \begin{zitemize}
-\item{Provisioned on-premises OpenShift Kubernetes clusters from bare metal using Ansible and Salt automation in an agile, iterative deployment model.}
+\item{Provisioned on-premises OpenShift Kubernetes clusters from bare metal using Ansible and Salt automation, onboarding six application teams from self-managed Docker VMs.}
 \item{Automated networking workflows through APIs integrated with company resources via containerization and Azure; monitored Palo Alto and Cisco Meraki to surface infrastructure vulnerabilities and reduce store downtime.}
-\item{Transformed company-wide asset management and discovery --- discovered roughly 22,000 previously unknown network devices, enabling potential tax write-offs up to \$2,200,000.}
+\item{Transformed company-wide asset management and discovery, finding roughly 22,000 previously unknown network devices and enabling potential tax write-offs of up to \$2,200,000.}
 \end{zitemize}
-
-%====================
-% EXPERIENCE C (archived)
-%====================
-% \subsection{{IT Specialist \hfill MAY 2017 --- Dec 2022}}
-% \subtext{Singh360 \hfill Medina, MN}
-% \begin{zitemize}
-% \item{Led small business IT operations and management, including the installation of networking infrastructure, hardware/software deployment, and software solutions management.}
-% \item{Managed the full IT life-cycle for all hardware assets, ensuring optimal performance and longevity.}
-% \item{Conducted comprehensive vulnerability assessments and penetration tests to secure the perimeter network, systems, and applications.}
-% \end{zitemize}
 
 \end{document}
