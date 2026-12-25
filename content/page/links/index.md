@@ -1,5 +1,6 @@
 ---
 title: Projects
+description: "Open source projects by Raj Singh, including garage-operator, tsdnsproxy, tsflow, and upstream Tailscale contributions."
 slug: links
 links:
   - title: garage-operator

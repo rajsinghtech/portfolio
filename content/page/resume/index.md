@@ -1,5 +1,6 @@
 ---
 title: "Resume"
+description: "Raj Singh's résumé: network and Kubernetes infrastructure engineering experience, certifications, and skills."
 slug: "resume"
 menu:
     main:
